@@ -1,0 +1,255 @@
+{
+  "info": {
+    "name": "AE-1473 Jeremy Arevalo - Books API",
+    "description": "API para gestionar libros con normalización y cálculo de precios",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Books",
+      "item": [
+        {
+          "name": "Crear Libro 1 - El Principito",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"  el principito  \",\n  \"author\": \"antoine de saint-exupery\",\n  \"priceUsd\": 10.0\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/books",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "books"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "201 Created",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"title\": \"  el principito  \",\n  \"author\": \"antoine de saint-exupery\",\n  \"priceUsd\": 10.0\n}"
+                },
+                "url": {
+                  "raw": "{{base_url}}/api/books",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "books"
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"id\": 1,\n  \"title\": \"El Principito\",\n  \"author\": \"Antoine De Saint-exupery\",\n  \"slug\": \"el-principito\",\n  \"priceUsd\": 10.0,\n  \"finalPrice\": 11.2\n}"
+            }
+          ]
+        },
+        {
+          "name": "Crear Libro 2 - El Quijote",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"  el quijote  \",\n  \"author\": \"miguel de cervantes\",\n  \"priceUsd\": 15.50\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/books",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "books"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "201 Created",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"title\": \"  el quijote  \",\n  \"author\": \"miguel de cervantes\",\n  \"priceUsd\": 15.50\n}"
+                },
+                "url": {
+                  "raw": "{{base_url}}/api/books",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "books"
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"id\": 2,\n  \"title\": \"El Quijote\",\n  \"author\": \"Miguel De Cervantes\",\n  \"slug\": \"el-quijote\",\n  \"priceUsd\": 15.50,\n  \"finalPrice\": 17.36\n}"
+            }
+          ]
+        },
+        {
+          "name": "Crear Libro 3 - Cien Años de Soledad",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/json"
+              }
+            ],
+            "body": {
+              "mode": "raw",
+              "raw": "{\n  \"title\": \"  cien años de soledad  \",\n  \"author\": \"gabriel garcia marquez\",\n  \"priceUsd\": 12.99\n}"
+            },
+            "url": {
+              "raw": "{{base_url}}/api/books",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "books"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "201 Created",
+              "originalRequest": {
+                "method": "POST",
+                "header": [
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json"
+                  }
+                ],
+                "body": {
+                  "mode": "raw",
+                  "raw": "{\n  \"title\": \"  cien años de soledad  \",\n  \"author\": \"gabriel garcia marquez\",\n  \"priceUsd\": 12.99\n}"
+                },
+                "url": {
+                  "raw": "{{base_url}}/api/books",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "books"
+                  ]
+                }
+              },
+              "status": "Created",
+              "code": 201,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "{\n  \"id\": 3,\n  \"title\": \"Cien Años De Soledad\",\n  \"author\": \"Gabriel Garcia Marquez\",\n  \"slug\": \"cien-años-de-soledad\",\n  \"priceUsd\": 12.99,\n  \"finalPrice\": 14.5488\n}"
+            }
+          ]
+        },
+        {
+          "name": "Obtener Todos los Libros",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/api/books",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "api",
+                "books"
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "200 OK",
+              "originalRequest": {
+                "method": "GET",
+                "header": [],
+                "url": {
+                  "raw": "{{base_url}}/api/books",
+                  "host": [
+                    "{{base_url}}"
+                  ],
+                  "path": [
+                    "api",
+                    "books"
+                  ]
+                }
+              },
+              "status": "OK",
+              "code": 200,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json"
+                }
+              ],
+              "body": "[\n  {\n    \"id\": 3,\n    \"title\": \"Cien Años De Soledad\",\n    \"author\": \"Gabriel Garcia Marquez\",\n    \"slug\": \"cien-años-de-soledad\",\n    \"priceUsd\": 12.99,\n    \"finalPrice\": 14.5488\n  },\n  {\n    \"id\": 2,\n    \"title\": \"El Quijote\",\n    \"author\": \"Miguel De Cervantes\",\n    \"slug\": \"el-quijote\",\n    \"priceUsd\": 15.50,\n    \"finalPrice\": 17.36\n  },\n  {\n    \"id\": 1,\n    \"title\": \"El Principito\",\n    \"author\": \"Antoine De Saint-exupery\",\n    \"slug\": \"el-principito\",\n    \"priceUsd\": 10.0,\n    \"finalPrice\": 11.2\n  }\n]"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://localhost:8080",
+      "type": "string"
+    }
+  ]
+}
